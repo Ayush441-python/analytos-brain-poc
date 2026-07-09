@@ -1,0 +1,46 @@
+{
+  "policies": [
+    {
+      "id": "content-agent-read",
+      "actor_role": "content-agent",
+      "effect": "permit",
+      "action": "read",
+      "resource_types": ["Product", "Feature", "Metric", "Persona", "ICPSegment"]
+    },
+    {
+      "id": "content-agent-deny-email",
+      "actor_role": "content-agent",
+      "effect": "forbid",
+      "action": "read",
+      "resource_types": ["EmailThread", "Person", "Decision"]
+    },
+    {
+      "id": "gtm-agent-read",
+      "actor_role": "gtm-agent",
+      "effect": "permit",
+      "action": "read",
+      "resource_types": ["Product", "Feature", "Metric", "Persona", "ICPSegment"]
+    },
+    {
+      "id": "gtm-agent-deny-email",
+      "actor_role": "gtm-agent",
+      "effect": "forbid",
+      "action": "read",
+      "resource_types": ["EmailThread", "Person", "Decision"]
+    },
+    {
+      "id": "admin-read-all",
+      "actor_role": "admin",
+      "effect": "permit",
+      "action": "read",
+      "resource_types": ["Product", "Feature", "Metric", "Persona", "ICPSegment", "EmailThread", "Person", "Decision"]
+    },
+    {
+      "id": "admin-write",
+      "actor_role": "admin",
+      "effect": "permit",
+      "action": "write",
+      "resource_types": ["Product", "Feature", "Metric", "Persona", "ICPSegment", "EmailThread", "Person", "Decision"]
+    }
+  ]
+}
